@@ -1,0 +1,17 @@
+4. Vernam Cipher 
+
+text = "HELLO"
+key = "XMCKL"
+
+cipher = ""
+for i in range(len(text)):
+    cipher += chr((ord(text[i]) + ord(key[i])) % 26 + 65)
+
+print("Encrypted:", cipher)
+
+# Decryption
+plain = ""
+for i in range(len(cipher)):
+    plain += chr((ord(cipher[i]) - ord(key[i])) % 26 + 65)
+
+print("Decrypted:", plain)
